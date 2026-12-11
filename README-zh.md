@@ -67,6 +67,7 @@ MCP（模型上下文协议）是一种开放协议，通过标准化的服务�
 
 ### 生产力与工作
 
+* [FairValid](https://github.com/moonlitnayeem/fairvalid-ai) ![GitHub stars](https://img.shields.io/github/stars/moonlitnayeem/fairvalid-ai?style=social) <img src="https://cdn.simpleicons.org/icloud/3693F3" width="16" height="16"/> - FairValid 官方托管 MCP 服务：验证电子邮件地址、查询任务结果和积分余额，并通过 FairMatch 搜索联系人；需要 FairValid 账户及 OAuth 授权或限定范围的 API 密钥。
 <!-- 生产力与工作部分将在后续填充高质量的MCP服务器实现 -->
 
 ### 开发与API
